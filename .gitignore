@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env
+*.log
+backend/node-api/data/store.json
+backend/node-api/data/uploads/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+reports/generated/
